@@ -1,0 +1,57 @@
+/* PowerBI Report Container */
+.powerbi-report-container {
+    width: 100%;
+    height: 100%;
+    flex: 1;
+    position: relative;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.powerbi-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: #666;
+    font-size: 1.1rem;
+}
+
+.powerbi-login-message {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: #666;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.powerbi-login-message p {
+    margin: 0;
+}
+
+.powerbi-embed {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Loading State */
+.powerbi-report-container.loading {
+    background-color: #f9f9f9;
+}
+
+/* Error State */
+.powerbi-report-container.error {
+    background-color: #fee;
+    color: #c00;
+    padding: 2rem;
+    text-align: center;
+}
+
+.powerbi-report-container.error p {
+    margin: 0.5rem 0;
+}
